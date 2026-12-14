@@ -55,6 +55,7 @@ It aims to improve operational efficiency, maintain organized business records, 
 - Loan management
 - Currency exchange rate management
 - Financial reporting
+- ![Inventory Management](inventory-management.png.PNG)
 
 ### Additional Modules
 - Product returns management
