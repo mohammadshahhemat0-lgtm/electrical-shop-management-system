@@ -38,6 +38,7 @@ It aims to improve operational efficiency, maintain organized business records, 
 ![Sales Management](sales-management.png.PNG)
 
 ### Purchase Management
+![Purchase Management](Purchase%20management.PNG)
 - Purchase registration
 - Purchase history
 - Purchase details and viewing
