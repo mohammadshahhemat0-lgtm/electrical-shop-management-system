@@ -47,6 +47,12 @@ It aims to improve operational efficiency, maintain organized business records, 
 - Customer records
 - Supplier records
 - Customer balance management
+- 
+## Project Screenshots
+
+### Customer Management
+![Customer Management](Customer%20Management.PNG)
+
   
 
 ### Financial Management
