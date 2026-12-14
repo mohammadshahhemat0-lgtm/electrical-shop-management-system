@@ -17,6 +17,8 @@ It aims to improve operational efficiency, maintain organized business records, 
 - Staff dashboard
 - Viewer dashboard
 - Business activity overview
+- ### Admin Dashboard
+![Admin Dashboard](admin-dashboard.png.PNG)
 
 ### Product and Inventory Management
 - Product registration and management
@@ -24,12 +26,16 @@ It aims to improve operational efficiency, maintain organized business records, 
 - Stock management
 - Stock monitoring
 - Inventory tracking
+### Products Management
+![Products Management](products-management.png.PNG)
 
 ### Sales Management
 - Sales recording and management
 - Customer information management
 - Sales history
 - Sales reporting
+- ### Sales Management
+![Sales Management](sales-management.png.PNG)
 
 ### Purchase Management
 - Purchase registration
