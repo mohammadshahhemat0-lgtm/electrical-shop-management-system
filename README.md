@@ -47,6 +47,7 @@ It aims to improve operational efficiency, maintain organized business records, 
 - Customer records
 - Supplier records
 - Customer balance management
+  
 
 ### Financial Management
 - Expense management
